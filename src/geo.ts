@@ -29,3 +29,5 @@ export function cardinal(deg:number) {
   return dirs[Math.round(deg/45) % 8];
 }
 
+
+
